@@ -20,6 +20,7 @@ The following information needs to be captured while adding a new ride -
    
 The following information needs to be captured while picking an available ride -
 1. Employee ID
+   
 The Vacant Seats count should be updated every time an employee books that particular ride. The
 Employee ID should not be the same for a particular ride between the employee who has add the
 ride and the employee booking. Same employee cannot book a ride twice.
