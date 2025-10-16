@@ -329,22 +329,7 @@ rm -rf node_modules package-lock.json
 npm install
 ```
 
-### Clear Browser Cache
-- Press `Ctrl + Shift + Delete` (Windows/Linux)
-- Press `Cmd + Shift + Delete` (Mac)
-- Clear LocalStorage: Open DevTools → Application → Local Storage → Clear
 
-## 🤝 Contributing
-
-This is a coding challenge project. For any questions or issues, please refer to the evaluation criteria provided.
-
-## 📄 License
-
-This project is created as part of a coding assessment.
-
-## 👨‍💻 Author
-
-Created with ❤️ following Angular best practices and clean code principles.
 
 ---
 
