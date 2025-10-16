@@ -6,5 +6,20 @@ import { Component } from '@angular/core';
   styleUrls: ['./app.component.scss']
 })
 export class AppComponent {
-  title = 'transport_facility';
+  title = 'Transport Facility Management';
+  activeTab: 'add' | 'available' = 'add';
+
+  /**
+   * Switch between tabs
+   */
+  switchTab(tab: 'add' | 'available'): void {
+    this.activeTab = tab;
+  }
+
+  /**
+   * Check if a tab is active
+   */
+  isActiveTab(tab: 'add' | 'available'): boolean {
+    return this.activeTab === tab;
+  }
 }
