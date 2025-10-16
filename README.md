@@ -6,8 +6,9 @@ You should be able to perform the following functionalities -
 2. Pick a ride
 3. Time matching rides only to be shown (Buffer time of +/- 60 minutes)
 4. Search/Filter for available rides based on Vehicle type
-Th following information needs to be captured while adding a new ride -
 
+
+The following information needs to be captured while adding a new ride -
 1. Employee ID (Mandatory, Unique)
 2. Vehicle Type (values - Bike, Car)
 3. Vehicle No (Mandatory)
@@ -15,6 +16,8 @@ Th following information needs to be captured while adding a new ride -
 5. Time (Mandatory)
 6. Pick-up Point (Mandatory)
 7. Destination (Mandatory)
+
+   
 The following information needs to be captured while picking an available ride -
 1. Employee ID
 The Vacant Seats count should be updated every time an employee books that particular ride. The
